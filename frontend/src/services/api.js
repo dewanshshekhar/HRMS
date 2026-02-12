@@ -1,4 +1,6 @@
-const API_BASE = import.meta.env.DEV ? 'http://127.0.0.1:5000' : '';
+const API_BASE = import.meta.env.DEV 
+  ? (import.meta.env.VITE_API_URL || 'http://127.0.0.1:5000') 
+  : (import.meta.env.VITE_API_URL || window.location.origin);
 
 /**
  * @typedef {Object} Employee
